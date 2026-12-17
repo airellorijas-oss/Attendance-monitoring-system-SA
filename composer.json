@@ -1,0 +1,13 @@
+{
+  "name": "cpsc/sa-attendance",
+  "description": "Web-Based Attendance Monitoring System with Automated DTR Generation for Student Assistants (Computer Lab, CPSC)",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "scripts": {
+    "start": "php -S 0.0.0.0:${PORT:-8080} -t ."
+  }
+}
