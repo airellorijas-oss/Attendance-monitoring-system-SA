@@ -5,7 +5,7 @@
  * Computer Laboratory, Camiguin Polytechnic State College (CPSC)
  */
 
-require_once 'database.php';
+require_once 'config/database.php';
 require_once 'config/helpers.php';
 
 // Handle AJAX Clock-In / Clock-Out Request
