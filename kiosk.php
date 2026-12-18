@@ -6,7 +6,7 @@
  */
 
 require_once '/database.php';
-require_once 'config/helpers.php';
+require_once '/helpers.php';
 
 // Handle AJAX Clock-In / Clock-Out Request
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['action'] === 'kiosk_scan') {
